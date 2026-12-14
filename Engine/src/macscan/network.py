@@ -30,7 +30,8 @@ def scan(deep=False, forensic=False):
         cols = line.split()
         if len(cols) < 9:
             continue
-        proc_name, pid, name_field = cols[0], cols[1], cols[-1]
+        proc_name, pid = cols[0], cols[1]
+        name_field = _name_column(cols)
         host = _remote_host(name_field)
         path = pid_paths.get(pid, "")
         key = (pid, host)
@@ -86,6 +87,18 @@ def _scan_listeners(pid_paths):
                 f"{proc_name} (pid {pid}) listens for connections but runs from {path} "
                 f"(expected under {canon}).", [path]))
     return findings
+
+
+def _name_column(cols):
+    """The NAME column of an lsof row, e.g. '10.0.0.5:51234->1.2.3.4:443'.
+
+    lsof prints the TCP state as a separate trailing token ('(ESTABLISHED)'),
+    so the last column is not the endpoint.
+    """
+    for col in cols[8:]:
+        if "->" in col:
+            return col
+    return cols[8]
 
 
 def _remote_host(name_field):
