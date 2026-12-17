@@ -1,0 +1,27 @@
+
+# Private / non-code (never commit)
+CLAUDE.md
+AGENTS.md
+.claude/
+.attic/
+PROGRESS.md
+*.log
+*error_log*
+*.txt.bak
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+*.jks
+*.keystore
+credentials.json
+secrets.*
+.DS_Store
+.build/
+build/
+dist/
+
