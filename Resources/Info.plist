@@ -31,6 +31,6 @@
     <key>LSApplicationCategoryType</key>    <string>public.app-category.utilities</string>
     <key>NSPrincipalClass</key>             <string>NSApplication</string>
     <key>NSHighResolutionCapable</key>      <true/>
-    <key>NSHumanReadableCopyright</key>     <string>Copyright © 2026 Pengyue Wang. Licensed under CC BY-NC-SA 4.0 — non-commercial use only.</string>
+    <key>NSHumanReadableCopyright</key>     <string>Copyright © 2026 Pengyue Wang. Licensed under PolyForm Noncommercial 1.0.0.</string>
 </dict>
 </plist>

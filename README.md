@@ -243,11 +243,11 @@ Claude generated boilerplate, scaffolded unit tests, and accelerated the front-e
 
 Copyright © 2026 Pengyue Wang.
 
-Continuum is licensed under the **Creative Commons
-Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**
-license — see [`LICENSE`](LICENSE). You may share and adapt the work for
-**non-commercial** purposes, with attribution, and any derivatives must be
-shared under the same license. The full text also ships inside the app at
+Continuum is licensed under the
+[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0):
+see [`LICENSE`](LICENSE). You may use, change and share it for **noncommercial**
+purposes. Anyone who receives a copy from you must also get the license terms and
+the `Required Notice` line. The full text also ships inside the app at
 `Continuum.app/Contents/Resources/LICENSE`.
 
 ## Data locations (shared with the standalone apps)

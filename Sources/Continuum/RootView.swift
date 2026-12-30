@@ -318,7 +318,7 @@ struct DonationView: View {
                 .animation(.easeOut(duration: 0.12), value: hovering)
                 .padding(.top, 4)
 
-                Text("Made with care by Pengyue Wang · CC BY-NC-SA 4.0")
+                Text("Made with care by Pengyue Wang · PolyForm Noncommercial 1.0.0")
                     .font(.caption)
                     .foregroundColor(Color.compatTertiary)
                     .padding(.bottom, 32)

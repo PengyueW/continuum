@@ -234,7 +234,7 @@ cp Resources/Info.plist "$APP/Contents/Info.plist"
 /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BUILD_NUMBER" \
     "$APP/Contents/Info.plist" >/dev/null
 cp Resources/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
-# Ship the license inside the bundle (CC BY-NC-SA 4.0).
+# Ship the license inside the bundle (PolyForm Noncommercial 1.0.0).
 [ -f LICENSE ] && cp LICENSE "$APP/Contents/Resources/LICENSE"
 
 # Bundle the localizations: one <lang>.lproj/Localizable.strings per language.
